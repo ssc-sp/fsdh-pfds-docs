@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@vuepress/bundler-vite": "2.0.0-rc.30",
+    "@vuepress/bundler-vite": "2.0.0-rc.33",
     "@vuepress/theme-default": "2.0.0-rc.131",
     "cypress": "^15.18.1",
     "eslint": "10.6.0",
