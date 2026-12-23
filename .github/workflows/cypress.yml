@@ -21,7 +21,7 @@ jobs:
           persist-credentials: false
         
       - name: Cypress run
-        uses: cypress-io/github-action@fa4a118725a8f001170d49631ea89e5d66fee626 # v7.4.1
+        uses: cypress-io/github-action@0e7f4b3b230a150d0d6fc4ab044a593e2c497601 # v7.4.11
         with:
           build: npm run docs:build
           start: npm start
